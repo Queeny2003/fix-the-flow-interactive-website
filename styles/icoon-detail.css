@@ -1,0 +1,43 @@
+.terug-link {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.terug-link::before {
+  content: "← ";
+}
+
+.icoon-paspoort {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.icoon-groot {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+  border: 2px solid var(--accent-color-lighter);
+  border-radius: 8px;
+  background-color: white;
+}
+
+.icoon-paspoort .kaart {
+  margin-bottom: 0;
+}
+
+.icoon-paspoort h2 {
+  font-size: var(--font-size-h3);
+}
+
+@media (min-width: 768px) {
+  .icoon-paspoort {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .icoon-groot,
+  .icoon-paspoort .kaart {
+    flex: 1;
+  }
+}
