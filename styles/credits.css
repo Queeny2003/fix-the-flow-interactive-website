@@ -1,0 +1,16 @@
+/* Lijsten in de kaarten */
+.credits-lijst {
+  padding-left: 20px;
+}
+
+@media (min-width: 768px) {
+  .credits-lijst {
+    columns: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .credits-lijst {
+    columns: 3;
+  }
+}
