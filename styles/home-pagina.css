@@ -1,0 +1,133 @@
+/* Intro */
+.intro {
+  font-size: 1.15em;
+  margin-bottom: 32px;
+}
+
+/* De twee kaarten */
+.kaarten-sectie {
+  display: flex;
+  margin-top: 32px;
+  gap: 24px;
+}
+
+.kaarten-sectie h2 {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.kaarten-sectie .kaart {
+  margin-bottom: 0;
+  flex: 1;
+  background-color: var(--accent-color-lighter);
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.kaart p {
+  min-height: 5.5em;
+}
+
+/* De knop-link */
+.knop {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 10px 16px;
+  border-radius: 3px;
+  background-color: var(--accent-color-lighter);
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.knop:hover {
+  background-color: var(--accent-color-light);
+  color: white;
+}
+
+/* De iconen en illustraties grid */
+.iconen-grid,
+.illustraties-grid {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.iconen-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.illustraties-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.iconen-grid li,
+.illustraties-grid li {
+  margin-bottom: 0;
+}
+
+.iconen-grid li {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.illustraties-grid img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* De cijfers */
+.cijfers {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.cijfers div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 16px;
+  border-left: 4px solid var(--accent-color);
+}
+
+.cijfers dd {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--font-size-h2);
+  color: var(--accent-color);
+}
+
+/* Grote schermen */
+@media (min-width: 768px) {
+  .kaarten-sectie {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .kaart-iconen {
+    flex: 2;
+  }
+
+  .kaart-illustraties {
+    flex: 1;
+  }
+
+  .cijfers {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .kaarten-sectie {
+    flex-direction: column;
+  }
+}
+
