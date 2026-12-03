@@ -1,0 +1,176 @@
+/* Zoeken */
+.zoekformulier {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.zoekformulier label {
+  width: 100%;
+  font-weight: bold;
+}
+
+.zoekformulier input {
+  flex: 1;
+  border: 2px solid var(--accent-color);
+}
+
+.zoekformulier input:hover {
+  background-color: var(--accent-color-lighter);
+}
+
+/* Varianten kiezen als knoppen */
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+fieldset input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+}
+
+fieldset label {
+  padding: 8px 16px;
+  border: 2px solid var(--accent-color);
+  border-radius: 3px;
+}
+
+fieldset label:hover {
+  background-color: var(--accent-color-lighter);
+}
+
+fieldset input:checked + label {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+fieldset input:focus-visible + label {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+/* Varianten wisselen */
+
+/* Standaard alleen Line tonen */
+.variant-fill,
+.variant-regular,
+.variant-diapositive {
+  display: none;
+}
+
+/* Fill */
+main:has(#variant-fill:checked) .variant-line {
+  display: none;
+}
+
+main:has(#variant-fill:checked) .variant-fill {
+  display: block;
+}
+
+/* Regular */
+main:has(#variant-regular:checked) .variant-line {
+  display: none;
+}
+
+main:has(#variant-regular:checked) .variant-regular {
+  display: block;
+}
+
+/* Diapositive */
+main:has(#variant-diapositive:checked) .variant-line {
+  display: none;
+}
+
+main:has(#variant-diapositive:checked) .variant-diapositive {
+  display: block;
+}
+
+/* Categoriemenu */
+.categorie-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.categorie-menu li {
+  margin-bottom: 0;
+}
+
+.categorie-menu a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background-color: var(--accent-color-lighter);
+  text-decoration: none;
+}
+
+/* Iconen grid */
+.iconen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.iconen-grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  padding: 16px;
+  border: 2px solid var(--accent-color-lighter);
+  border-radius: 8px;
+  background-color: white;
+  text-align: center;
+}
+
+.iconen-grid li:hover {
+  border-color: var(--accent-color);
+}
+
+.iconen-grid a {
+  color: var(--accent-color);
+}
+
+
+/* Uitleg-blokken */
+.gebruik-opties {
+  margin-top: 48px;
+}
+
+.gebruik-opties details {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--accent-color-light);
+}
+
+.gebruik-opties summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.gebruik-opties summary em {
+  font-style: normal;
+}
+
+
+/* Grote schermen */
+@media (min-width: 768px) {
+  .iconen-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .iconen-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
