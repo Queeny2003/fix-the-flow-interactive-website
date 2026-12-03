@@ -1,0 +1,8 @@
+/* Lijsten in de kaarten */
+.kaart ul {
+  padding-left: 20px;
+}
+
+.kaart li b {
+  color: var(--accent-color);
+}

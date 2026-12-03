@@ -1,0 +1,9 @@
+main h2 {
+  margin-top: 40px;
+  font-size: var(--font-size-h3);
+}
+
+main > ul {
+  list-style: none;
+  padding: 0;
+}
