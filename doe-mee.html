@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
@@ -40,7 +39,6 @@
         <main id="inhoud">
             <h1>Doe mee</h1>
 
-            <div class="kaart">
             <div class="intro-kaart">
             <h2>Samen maken we overheidscommunicatie toegankelijker</h2>
             <p>
@@ -100,6 +98,29 @@
             </section>
         </main>
 
+        <!-- overlay met inzendformulier-->
+         <div class="overlay" id="formulier-overlay" hidden>
+            <section class="inzendformulier-venster">
+                <button id="sluit-inzendformulier" type="button">Sluiten</button>
+
+                <h2>Stuur jouw idee in!</h2>
+                <p>Heb je een idee voor een nieuw icoon of een illustratie? Laat het ons weten.</p>
+
+                <form id="idee-formulier">
+                    <label for="naam">Naam</label>
+                    <input type="text" id="naam" name="naam" required>
+
+                    <label for="e-mail">E-mail</label> 
+                    <input type="email" id="e-mail" name="e-mail" required>
+
+                    <label for="idee">Jouw idee</label>
+                    <textarea id="idee" name="idee" required></textarea>
+
+                    <button type="submit">Verstuur idee</button>
+
+                </form>
+            </section>
+         </div>
         <footer>
             <div class="footer-teksten">
                 <div>
