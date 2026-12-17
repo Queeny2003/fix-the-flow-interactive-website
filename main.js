@@ -19,4 +19,8 @@ const overlay = document.querySelector("#formulier-overlay");
 openKnop.addEventListener("click", function () {
     overlay.hidden = false;
 });
+
+// formulier sluiten
+sluitKnop.addEventListener("click", function () {
+    overlay.hidden = true;
 });
