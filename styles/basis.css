@@ -79,7 +79,7 @@ main {
 }
 
 /* Grote schermen */
-@media (min-width: 768px) {
+@media (width >= 768px) {
   main {
     padding: 40px 32px;
   }
