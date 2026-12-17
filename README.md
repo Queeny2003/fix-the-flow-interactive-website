@@ -36,7 +36,7 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 <!-- Voeg een mooie poster visual toe 📸 -->
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-laptop.png)
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-desktop.png)
-![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-mobile.png)
+<img src="https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-mobile.png?raw=true" alt="Homepage op mobiel" width="300">
 
 <!-- Voeg eventueel extra screenshots toe van de iconenpagina en het inzendformulier 📸 -->
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Iconenpage-laptop.png)
