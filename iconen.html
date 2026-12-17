@@ -39,39 +39,50 @@
     <main id="inhoud">
         <h1>Maak eenvoudig gebruik van onze rechtenvrije <em>iconen</em></h1>
 
-          <!-- Zoeken -->
-        <search>
-          <form class="zoekformulier">
-            <label for="iconen-search">Zoek een icoon</label>
-            <input type="search" id="iconen-search" name="icoon" placeholder="Bijv. afval, parkeren, verhuizen">
-            <button type="submit">Zoeken</button>
-          </form>
-        </search>
+        <div class="iconen-layout">
+          <div class="filters">
 
-          <!-- Variant kiezen: de CSS laat de juiste plaatjes zien -->
-        <fieldset>
-          <legend>Variant</legend>
-          <input type="radio" name="variant" id="variant-line" checked>
-          <label for="variant-line">Line</label>
-          <input type="radio" name="variant" id="variant-fill">
-          <label for="variant-fill">Fill</label>
-          <input type="radio" name="variant" id="variant-regular">
-          <label for="variant-regular">Regular</label>
-          <input type="radio" name="variant" id="variant-diapositive">
-          <label for="variant-diapositive">Diapositive</label>
-        </fieldset>
+            <!-- Zoeken -->
+              <search>
+                <form class="zoekformulier">
+                  <label for="iconen-search">Zoek een icoon</label>
+                  <input type="search" id="iconen-search" name="icoon" placeholder="Bijv. afval, parkeren, verhuizen">
+                  <button type="submit">Zoeken</button>
+                </form>
+              </search>
 
-          <!-- Categorie-menu -->
-        <nav class="categorie-menu">
-            <ul>
-              <li><a href="#afval">Afval en milieu</a></li>
-              <li><a href="#burgerzaken">Burgerzaken</a></li>
-              <li><a href="#zorg">Zorg en welzijn</a></li>
-              <li><a href="#wonen">Wonen en openbare ruimte</a></li>
-              <li><a href="#ondernemen">Ondernemen en inkomen</a></li>
-            </ul>
-          </nav>
+            <!-- Variant kiezen: de CSS laat de juiste plaatjes zien -->
+              <fieldset>
+                <form class="variant">
+                  <legend>Variant</legend>
+                  <input type="radio" name="variant" id="variant-line" checked>
+                  <label for="variant-line">Line</label>
+                  <input type="radio" name="variant" id="variant-fill">
+                  <label for="variant-fill">Fill</label>
+                  <input type="radio" name="variant" id="variant-regular">
+                  <label for="variant-regular">Regular</label>
+                  <input type="radio" name="variant" id="variant-diapositive">
+                  <label for="variant-diapositive">Diapositive</label>
+                </form>
+              </fieldset>
 
+            <!-- Categorie-menu -->
+          <div class="categorie-menu">
+            <nav>
+              <ul>
+                <legend>Categorieën</legend>
+                <li><a href="#afval">Afval en milieu</a></li>
+                <li><a href="#burgerzaken">Burgerzaken</a></li>
+                <li><a href="#zorg">Zorg en welzijn</a></li>
+                <li><a href="#wonen">Wonen en openbare ruimte</a></li>
+                <li><a href="#ondernemen">Ondernemen en inkomen</a></li>
+              </ul>
+            </nav>
+          </div>
+          </div> 
+          <!-- einde filters -->
+
+          <!-- Iconen -->
           <section>
             <h2>Iconen</h2>
             <ul class="iconen-grid">
@@ -205,8 +216,8 @@
               </li>
             </ul>
           </section>
+        </div>
           
-        
           <!-- Uitleg die voor ALLE iconen geldt -->
         <section class="gebruik-opties">
           <h2>Zo gebruik je de iconen</h2>
@@ -236,38 +247,36 @@
         </section>
     </main>
 
-  <footer>
-      <div class="footer-teksten">
-        <div>
-          <h2>Over de iconen</h2>
-          <p>Deze set is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en overheidsinstanties. Mis je een icoon? Stuur een omschrijving naar <a href="mailto:hallo@opengemeenten.nl">hallo@opengemeenten.nl</a></p>
+    <footer>
+        <div class="footer-teksten">
+          <div>
+            <h2>Over de iconen</h2>
+            <p>Deze set is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en overheidsinstanties. Mis je een icoon? Stuur een omschrijving naar <a href="mailto:hallo@opengemeenten.nl">hallo@opengemeenten.nl</a></p>
+          </div>
+
+          <div>
+            <h2>Gebruik</h2>
+            <ul>
+              <li><a href="https://github.com/OpenGemeenten/Iconenset/">GitHub repository</a></li>
+              <li><a href="https://github.com/OpenGemeenten/Iconenset/archive/refs/heads/master.zip">Download als ZIP</a></li>
+              <li><a href="https://www.gemeenteniconen.nl/storybook/">Componentenbibliotheek (Storybook)</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2>OpenGemeenten</h2>
+            <ul>
+              <li><a href="https://www.opengemeenten.nl/">opengemeenten.nl</a></li>
+              <li><a href="https://www.opengemeenten.nl/contact">contact</a></li>
+              <li><a href="rechtenvrij.html">Rechtenvrij (CC0)</a></li>
+            </ul>
+          </div>
         </div>
 
-        <div>
-          <h2>Gebruik</h2>
-          <ul>
-            <li><a href="https://github.com/OpenGemeenten/Iconenset/">GitHub repository</a></li>
-            <li><a href="https://github.com/OpenGemeenten/Iconenset/archive/refs/heads/master.zip">Download als ZIP</a></li>
-            <li><a href="https://www.gemeenteniconen.nl/storybook/">Componentenbibliotheek (Storybook)</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2>OpenGemeenten</h2>
-          <ul>
-            <li><a href="https://www.opengemeenten.nl/">opengemeenten.nl</a></li>
-            <li><a href="https://www.opengemeenten.nl/contact">contact</a></li>
-            <li><a href="rechtenvrij.html">Rechtenvrij (CC0)</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <a href="https://github.com/OpenGemeenten/Iconenset/">
-        <img src="assets/pngfind.com-github-logo-png-1766942.png" alt="OpenGemeenten Iconenset op GitHub">
-      </a>
-</footer>
-    
-    
-</body>
+        <a href="https://github.com/OpenGemeenten/Iconenset/">
+          <img src="assets/pngfind.com-github-logo-png-1766942.png" alt="OpenGemeenten Iconenset op GitHub">
+        </a>
+    </footer>   
+  </body>
 </html>
 
