@@ -14,9 +14,9 @@ Voor de opdrachtgever OpenGemeenten heb ik gewerkt aan het verbeteren en uitbrei
 
 DDe bestaande iconenset bestaat uit ongeveer 250 iconen in vier verschillende varianten: Line, Fill, Regular en Diapositive. De iconen zijn bedoeld voor gemeentelijke websites en kunnen gebruikt worden voor bijvoorbeeld navigatie, formulieren en toptaken.
 
-Op de website kunnen bezoekers door de iconen bladeren, zoeken naar specifieke iconen en verschillende varianten bekijken. Daarnaast zijn er detailpagina's met extra informatie over de betekenis en het gebruik van een icoon.
+Mijn opdracht was om de website verder te ontwikkelen en gebruiksvriendelijker te maken. Hierbij heb ik gekeken naar de structuur, vormgeving, toegankelijkheid en verschillende interactieve mogelijkheden.
 
-Naast de iconenpagina heb ik verschillende andere pagina's gemaakt en verbeterd:
+Ik heb onder andere gewerkt aan de volgende onderdelen:
 
 - **Homepage:** een introductie van de website 
 - **Iconen:** een overzicht met zoekfunctie en filters om iconen makkelijker te vinden.
@@ -30,10 +30,12 @@ Naast de iconenpagina heb ik verschillende andere pagina's gemaakt en verbeterd:
 
 Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere schermen.
 
+<!-- Voeg een link toe naar Github Pages 🌐-->
 **Bekijk de website:** [Gemeente-iconen](https://queeny2003.github.io/fix-the-flow-interactive-website/)
 
 <!-- Voeg een mooie poster visual toe 📸 -->
-<!-- Voeg een link toe naar Github Pages 🌐-->
+<!-- Voeg eventueel extra screenshots toe van de iconenpagina en het inzendformulier 📸 -->
+
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
