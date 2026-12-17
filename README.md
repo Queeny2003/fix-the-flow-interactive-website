@@ -39,6 +39,12 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
 
 ## Bronnen
+- [OpenGemeenten - Design challenge](https://github.com/fdnd-agency/gemeenteniconen.nl/wiki/Design-Challenge)
+- [MDN Web Docs](https://developer.mozilla.org/)
+- [W3C - Web Accessibility Initiative](https://www.w3.org/WAI/)
+- [NL Design System](https://nldesignsystem.nl)
+- [Figma](https://www.figma.com/design/uS01EQe24u7XbNXwXGqZLv/GemeentenIconen-opdracht?m=auto&t=6Z2y3VsDoNjsVzH1-6)
+
 
 ## Licentie
 
