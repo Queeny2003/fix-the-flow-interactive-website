@@ -15,4 +15,8 @@ const openKnop = document.querySelector(".inzendformulier");
 const sluitKnop = document.querySelector("#sluit-inzendformulier");
 const overlay = document.querySelector("#formulier-overlay");
 
+// formulier openen
+openKnop.addEventListener("click", function () {
+    overlay.hidden = false;
+});
 });
