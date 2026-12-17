@@ -59,6 +59,8 @@ Met een media query verandert de indeling op kleinere schermen.
 - [W3C - Web Accessibility Initiative](https://www.w3.org/WAI/)
 - [NL Design System](https://nldesignsystem.nl)
 - [Figma](https://www.figma.com/design/uS01EQe24u7XbNXwXGqZLv/GemeentenIconen-opdracht?m=auto&t=6Z2y3VsDoNjsVzH1-6)
+- [README](https://www.geeksforgeeks.org/git/what-is-readme-md-file/)
+- [Mockup schermen](https://websitemockupgenerator.com)
 
 
 ## Licentie
