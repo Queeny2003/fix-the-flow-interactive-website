@@ -1,7 +1,9 @@
 /* Zoeken */
 .zoekformulier {
+  display: grid;
   gap: 8px;
   margin-bottom: 24px;
+  padding: 16px;
   box-shadow: var(--shadow);
 }
 
@@ -22,8 +24,14 @@
 /* Varianten kiezen als knoppen */
 fieldset {
   display: flex;
+  flex-direction: column;
   gap: 8px;
+  border: 0;
   box-shadow: var(--shadow);
+}
+
+legend {
+  margin-bottom: 8px;
 }
 
 fieldset input[type="radio"] {
@@ -32,9 +40,12 @@ fieldset input[type="radio"] {
 }
 
 fieldset label {
+  display: block;
   padding: 8px 16px;
   border: 2px solid var(--accent-color);
   border-radius: 3px;
+  margin-bottom: 5px;
+  width: 100%;
 }
 
 fieldset label:hover {
@@ -99,6 +110,7 @@ main:has(#variant-diapositive:checked) .variant-diapositive {
   gap: 8px;
   list-style: none;
   margin: 24px 0;
+  padding: 16px;
   box-shadow: var(--shadow);
 }
 
