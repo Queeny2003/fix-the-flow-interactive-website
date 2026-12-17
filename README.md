@@ -6,7 +6,7 @@ De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-inter
 
 # Gemeente-iconen
 <!-- Geef je project een titel en schrijf in één zin wat het is -->
-Een gebruiksvriendelijke website voor het zoeken, bekijken en gebruiken van rechtenvrije iconen en illustraties voor Nederlandse gemeenten.
+Een open en rechtenvrije iconenset voor Nederlandse gemeenten, waarmee bezoekers eenvoudig iconen en illustraties kunnen vinden en gebruiken.
 
 ## Beschrijving
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
