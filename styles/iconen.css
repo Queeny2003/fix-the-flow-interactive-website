@@ -87,6 +87,11 @@ main:has(#variant-diapositive:checked) .variant-diapositive {
   display: block;
 }
 
+.categorie-menu {
+  display: grid;
+  align-self: start;
+}
+
 /* Categoriemenu */
 .categorie-menu ul {
   display: flex;
