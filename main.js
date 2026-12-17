@@ -4,7 +4,11 @@ const menuKnop = document.querySelector("#menu-knop");
 const menu = document.querySelector("#menu");
 
 menuKnop.addEventListener("click", function () {
+menuKnop.addEventListener("click", toggleMenu);
+
+function toggleMenu() {
   menu.classList.toggle("open");
+}
 
 // elementen van het inzednformulier 
 const openKnop = document.querySelector(".inzendformulier");
