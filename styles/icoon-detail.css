@@ -1,10 +1,24 @@
+#inhoud {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
 }
 
+.terug-link {
+    font-weight: bold;
 }
 
 .icoon-groot {
+  margin: 24px;
 }
 
+h1 {
+  font-size: var(--font-size-h1);
+  color: var(--primary-text);
+  margin-top: 24px;
 }
 
+.download-knop :hover {
+  color: var(--accent-color);
 
+}
