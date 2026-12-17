@@ -12,7 +12,7 @@ Een open en rechtenvrije iconenset voor Nederlandse gemeenten, waarmee bezoekers
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
 Voor de opdrachtgever OpenGemeenten heb ik gewerkt aan het verbeteren en uitbreiden van de website Gemeente-Iconen.
 
-De website biedt een overzicht van ongeveer 250 rechtenvrije iconen in vier verschillende varianten. Gemeenten kunnen deze iconen gebruiken op hun eigen websites en aanpassen aan hun huisstijl.
+DDe bestaande iconenset bestaat uit ongeveer 250 iconen in vier verschillende varianten: Line, Fill, Regular en Diapositive. De iconen zijn bedoeld voor gemeentelijke websites en kunnen gebruikt worden voor bijvoorbeeld navigatie, formulieren en toptaken.
 
 Op de website kunnen bezoekers door de iconen bladeren, zoeken naar specifieke iconen en verschillende varianten bekijken. Daarnaast zijn er detailpagina's met extra informatie over de betekenis en het gebruik van een icoon.
 
