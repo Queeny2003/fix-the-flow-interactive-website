@@ -64,3 +64,29 @@ ul {
     border-radius: 24px;
 }
 
+/* de velden van het inzendformulier */ 
+#idee-formulier input:user-invalid,
+#idee-formulier textarea:user-invalid {
+    background-color: rgb(247, 144, 144);
+}
+#idee-formulier input:user-valid,
+#idee-formulier textarea:user-valid {
+    background-color: rgb(152, 236, 152);
+}
+
+#idee-formulier input,
+#idee-formulier textarea {
+    padding: 10px;
+    border: 2px solid var(--accent-color);
+    border-radius: 6px;
+    font: inherit; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* knoppen en velden onder elkaar */
+#idee-formulier {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
