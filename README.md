@@ -34,8 +34,11 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 **Bekijk de website:** [Gemeente-iconen](https://queeny2003.github.io/fix-the-flow-interactive-website/)
 
 <!-- Voeg een mooie poster visual toe 📸 -->
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/laptop.png)
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/desktop.png)
 <!-- Voeg eventueel extra screenshots toe van de iconenpagina en het inzendformulier 📸 -->
-
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Iconenpage-laptop.png)
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Inzendformulier-laptop.png)
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
