@@ -13,3 +13,26 @@
     margin-bottom: 24px;
 }
 
+h2 {
+    font-size: var(--font-size-h2);
+}
+
+.intro-kaart h2,
+.kaart h2,
+.inzend-sectie {
+    color: var(--accent-color);
+}
+
+.intro-kaart h2 {
+    font-size: 1.7rem;
+}
+
+body {
+    line-height: 1.5;
+}
+
+p,
+ul {
+    font-size: var(--font-size-body);
+    color: var(--accent-color-light);
+}
