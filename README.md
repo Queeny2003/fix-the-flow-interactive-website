@@ -34,8 +34,10 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 **Bekijk de website:** [Gemeente-iconen](https://queeny2003.github.io/fix-the-flow-interactive-website/)
 
 <!-- Voeg een mooie poster visual toe 📸 -->
-![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/laptop.png)
-![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/desktop.png)
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-laptop.png)
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-desktop.png)
+![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-mobile.png)
+
 <!-- Voeg eventueel extra screenshots toe van de iconenpagina en het inzendformulier 📸 -->
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Iconenpage-laptop.png)
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Inzendformulier-laptop.png)
