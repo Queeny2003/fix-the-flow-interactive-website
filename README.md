@@ -37,6 +37,14 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+### HTML - Icoonvarianten
+
+met radio buttons kunnen bezoekers een icoonvariant kiezen.
+<!-- code toevoegen + screenshot met hoe het is geworden -->
+
+### CSS - Responsive design
+Met een media query verandert de indeling op kleinere schermen.
+<!-- code toevoegen + screenshot met hoe het is geworden -->
 
 ## Bronnen
 - [OpenGemeenten - Design challenge](https://github.com/fdnd-agency/gemeenteniconen.nl/wiki/Design-Challenge)
