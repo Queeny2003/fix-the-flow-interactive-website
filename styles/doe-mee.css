@@ -36,3 +36,21 @@ ul {
     font-size: var(--font-size-body);
     color: var(--accent-color-light);
 }
+
+/* achtergrond van het inzendformulier */
+.overlay {
+    position: fixed; 
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    z-index: 10;
+}
+
+/* overlay verbergen wanneer hidden actief is */
+.overlay[hidden] {
+    display: none;
+}
+
