@@ -5,10 +5,33 @@ Ontwerp en maak een interactieve website voor een opdrachtgever.
 De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
 
 # Gemeente-iconen
+<!-- Geef je project een titel en schrijf in één zin wat het is -->
 Een gebruiksvriendelijke website voor het zoeken, bekijken en gebruiken van rechtenvrije iconen en illustraties voor Nederlandse gemeenten.
 
 ## Beschrijving
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
+Voor de opdrachtgever OpenGemeenten heb ik gewerkt aan het verbeteren en uitbreiden van de website Gemeente-Iconen.
+
+De website biedt een overzicht van ongeveer 250 rechtenvrije iconen in vier verschillende varianten. Gemeenten kunnen deze iconen gebruiken op hun eigen websites en aanpassen aan hun huisstijl.
+
+Op de website kunnen bezoekers door de iconen bladeren, zoeken naar specifieke iconen en verschillende varianten bekijken. Daarnaast zijn er detailpagina's met extra informatie over de betekenis en het gebruik van een icoon.
+
+Naast de iconenpagina heb ik verschillende andere pagina's gemaakt en verbeterd:
+
+- **Homepage:** een introductie van de website 
+- **Iconen:** een overzicht met zoekfunctie en filters om iconen makkelijker te vinden.
+- **Icoondetailpagina:** extra informatie over een specifiek icoon.
+- **Illustraties:** een overzicht van beschikbare illustraties.
+- **Doe mee:** een formulier waarmee bezoekers ideeën voor nieuwe iconen of illustraties kunnen insturen.
+- **Rechtenvrij:** informatie over het gebruik van de iconen.
+- **Credits:** informatie over de gebruikte bronnen.
+- **Privacyverklaring:** informatie over de verwerking van persoonsgegevens.
+- **404-error pagina:** een pagina die verschijnt als iets op de site niet meer bestaat.
+
+Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere schermen.
+
+**Bekijk de website:** [Gemeente-iconen](https://queeny2003.github.io/fix-the-flow-interactive-website/)
+
 <!-- Voeg een mooie poster visual toe 📸 -->
 <!-- Voeg een link toe naar Github Pages 🌐-->
 
