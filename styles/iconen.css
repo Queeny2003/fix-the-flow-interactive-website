@@ -142,6 +142,12 @@ main:has(#variant-diapositive:checked) .variant-diapositive {
 }
 
 
+.iconen-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 24px;
+  align-items: start;
+}
 /* Uitleg-blokken */
 .gebruik-opties {
   margin-top: 48px;
