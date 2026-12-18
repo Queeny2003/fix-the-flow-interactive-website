@@ -48,7 +48,8 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 Met radio buttons kunnen bezoekers kiezen tussen vier icoonvarianten: Line, Fill, Regular en Diapositive.
 <!-- code toevoegen + screenshot met hoe het is geworden -->
 
-```<input type="radio" name="variant" id="variant-line" checked>
+```
+<input type="radio" name="variant" id="variant-line" checked>
 <label for="variant-line">Line</label>
 ```
 <img src="https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Icoonvarianten-radio-buttons.png?raw=true" alt="Homepage op mobiel" width="300">
