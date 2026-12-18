@@ -35,8 +35,7 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 
 <!-- Voeg een mooie poster visual toe 📸 -->
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-laptop.png)
-![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-desktop.png)
-<img src="https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-mobile.png?raw=true" alt="Homepage op mobiel" width="300">
+
 
 <!-- Voeg eventueel extra screenshots toe van de iconenpagina en het inzendformulier 📸 -->
 ![image alt](https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Iconenpage-laptop.png)
@@ -44,20 +43,47 @@ Ook heb ik gewerkt aan de navigatie, waaronder een hamburgermenu voor kleinere s
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+
 ### HTML - Icoonvarianten
 Met radio buttons kunnen bezoekers kiezen tussen vier icoonvarianten: Line, Fill, Regular en Diapositive.
 <!-- code toevoegen + screenshot met hoe het is geworden -->
-
 ```
 <input type="radio" name="variant" id="variant-line" checked>
 <label for="variant-line">Line</label>
 ```
 <img src="https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Icoonvarianten-radio-buttons.png?raw=true" alt="Homepage op mobiel" width="300">
 
+### CSS - Varianten verwisselen
+Met CSS :has() en :checked worden de juiste iconen getoond zonder Javascript.
+```
+main:has(#variant-fill:checked) .variant-line {
+  display: none;
+}
+
+main:has(#variant-fill:checked) .variant-fill {
+  display: block;
+}
+```
 
 ### CSS - Responsive design
-Met een media query verandert de indeling op kleinere schermen.
+Met CSS Grid en media queries past het iconenraster zich aan verschillende schermformaten aan.
 <!-- code toevoegen + screenshot met hoe het is geworden -->
+```
+.iconen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 768px) {
+  .iconen-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+```
+<img src="https://github.com/Queeny2003/fix-the-flow-interactive-website/blob/main/Homepage-mobile.png?raw=true" alt="Homepage op mobiel" width="300">
+
+### JavaScript – Interactieve onderdelen
+JavaScript gebruik ik onder andere voor het openen en sluiten van het hamburgermenu en het inzendformulier.
 
 ## Bronnen
 - [OpenGemeenten - Design challenge](https://github.com/fdnd-agency/gemeenteniconen.nl/wiki/Design-Challenge)
